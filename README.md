@@ -1,4 +1,4 @@
-# bounty_brain_api — Projeto de Testes Automatizados com Java
+# bounty_brain_api — Projeto de Testes com Java
 
 Aplicação RESTful para gerenciar **Flashcards** e **Decks**.  
 Foco em qualidade de testes: **JUnit 5 + Mockito**, `@DataJpaTest` para repositórios e **Testcontainers (MySQL)** para testes de integração.
